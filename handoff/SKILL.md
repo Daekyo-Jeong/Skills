@@ -19,7 +19,7 @@ The goal is **resumability**, not a chat transcript. A reader who has never seen
 Fill in every section below. If a section genuinely doesn't apply, write "N/A" with a one-line reason rather than dropping it — the next agent should never wonder if you forgot.
 
 Pull facts from the actual session, not assumptions:
-- File paths: from `view`, `bash_tool` outputs, or files you edited. Always absolute or repo-relative.
+- File paths: from files you read, command output, or files you edited. Always absolute or repo-relative.
 - Commands: ones that were actually run, not ones that "should" work. Mark untested commands clearly.
 - Decisions: things the user explicitly chose or rejected, with one-line rationale.
 - Open questions: anything you flagged for the user but didn't resolve.
@@ -133,7 +133,7 @@ If specific past exchanges matter, summarize them — don't quote walls of chat.
 2. **Check for existing file.** If one exists, follow the rule in "When this skill is active" above.
 3. **Gather facts.** Before writing, quickly scan: what files did you touch this session? What commands ran successfully? What did the user decide? What's still open?
 4. **Draft the file.** Fill the template. Omit no sections without an explicit N/A.
-5. **Verify paths exist.** Any file path you cite should actually exist. Run a quick `ls` or `view` if uncertain.
+5. **Verify paths exist.** Any file path you cite should actually exist. Run a quick `ls` if uncertain.
 6. **Self-review pass.** Reread as if you're the next agent who knows nothing. Can you resume? What's missing?
 7. **Show the user.** Either display the file or summarize what you wrote and where. Ask if anything important was missed.
 
